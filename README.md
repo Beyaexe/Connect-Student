@@ -1,8 +1,9 @@
-# ProjetoTCC
-O aplicativo de Gestão de Alunos é uma ferramenta desenvolvida para instituições de ensino, como escolas e colégios, que desejam simplificar e aprimorar o processo de gerenciamento de informações dos alunos. Esta aplicação oferece uma variedade de recursos que permitem o acompanhamento eficiente do progresso acadêmico dos estudantes, automatizando tarefas administrativas e melhorando a comunicação entre alunos, professores e administradores.
+# Sobre o projeto
+O Connect Student é uma rede social escolar desenvolvida como Trabalho de Conclusão de Curso (TCC), com o objetivo de centralizar informações acadêmicas, facilitar a comunicação e promover a integração entre alunos, professores e equipes administrativas de instituições de ensino.
 
-A comunicação é a funcionalidade principal, onde busca facilitra a comunicação entre alunos, professores e administração. por meio de mensagens internas, notificações e compartilhamento de informações importantes por publicações.
+A plataforma contempla gerenciamento de usuários e perfis, informações acadêmicas, feed de publicações institucionais, recursos de comunicação, gerenciamento de solicitações e compartilhamento de arquivos. Sua arquitetura multi-tenant permite a organização de diferentes unidades escolares, enquanto o controle de acesso baseado em papéis (RBAC) estabelece permissões e funcionalidades específicas para cada perfil de usuário.
 
-O projeto será desenvolvido e estruturado à base de documentação UML com diagramas de caso de uso, atividade, classe e sequência, Kotlin juntamente da ferramenta Android Studio, Firebase como Banco de Dados, Photoshop, CorelDraw e Android Studio para estilização.
+O aplicativo foi desenvolvido utilizando Kotlin, Android Studio e Firebase, com planejamento e modelagem de sistemas fundamentados em documentação UML, incluindo diagramas de casos de uso, atividades, classes e sequência.
+A equipe de desenvolvedores(as) é composta por Anahi Mamani, Beatriz Witer, Joissi Airane e Jonatas Bahia.
 
 OBS: Caso você já seja um usuário do aplicativo em questão e deseja excluir a sua conta, entre em contato com um dos desenvolvedores presentes na sua unidade escolar.
